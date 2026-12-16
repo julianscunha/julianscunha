@@ -23,11 +23,11 @@
 
 # About
 
-Senior Technical Consultant with over **15 years of experience** in enterprise infrastructure, virtualization, backup, cloud computing and automation.
+Senior technical consultant with more than 15 years in enterprise infrastructure, virtualization, backup, cloud and automation.
 
-Specialized in designing, implementing and supporting mission-critical environments with emphasis on **VMware**, **Veeam**, **Windows Server**, **Linux**, **PowerShell**, **Python** and **Cloud** technologies.
+I design, deploy and support mission-critical environments, mostly on VMware, Veeam, Windows Server and Linux, and automate them with PowerShell and Python. I also build enterprise applications with Python and FastAPI.
 
-Currently focused on infrastructure automation, cloud cost optimization, AI-assisted engineering and enterprise tooling.
+Right now I'm working on infrastructure automation, cloud cost modeling, AI-assisted engineering with LLM orchestration, and internal tooling for enterprises.
 
 
 # Core Expertise
@@ -100,7 +100,7 @@ Currently focused on infrastructure automation, cloud cost optimization, AI-assi
 <details open>
 <summary><b> Veeam Sizer Pro</b></summary>
 
-Enterprise sizing and licensing platform for **VCSP / PPU** environments.
+Sizing and licensing platform for VCSP / PPU environments.
 
 | Category | Details |
 |-----------|---------|
@@ -127,7 +127,7 @@ Automates VMware licensing assessment according to Broadcom's subscription model
 <details>
 <summary><b> Veeam VBR AsBuilt</b></summary>
 
-Automated deployment and execution of **AsBuiltReport** for Veeam Backup & Replication.
+Deploys and runs AsBuiltReport for Veeam Backup & Replication automatically.
 
 | Category | Details |
 |-----------|---------|
@@ -140,7 +140,7 @@ Automated deployment and execution of **AsBuiltReport** for Veeam Backup & Repli
 <details>
 <summary><b> Lead.Tracker</b></summary>
 
-AI-assisted Opportunity Intelligence Platform.
+Finds sales opportunities in customer and prospect data, with AI assistance.
 
 | Category | Details |
 |-----------|---------|
@@ -168,9 +168,9 @@ Repositories:
 
 ## Senior Technical Consultant
 
-**2021 — Present**
+**2021 to present**
 
-Working with enterprise customers designing, deploying and supporting mission-critical infrastructures.
+I design, deploy and support mission-critical infrastructure for enterprise customers.
 
 ### Main Responsibilities
 
@@ -189,9 +189,9 @@ Working with enterprise customers designing, deploying and supporting mission-cr
 
 ## Infrastructure & Network Analyst
 
-**2010 — 2021**
+**2010 to 2021**
 
-Responsible for infrastructure administration and implementation projects.
+Infrastructure administration and implementation projects.
 
 ### Technologies
 
@@ -208,7 +208,7 @@ Responsible for infrastructure administration and implementation projects.
 
 ## Earlier Career
 
-**2001 — 2010**
+**2001 to 2010**
 
 - IT Instructor
 - Support Technician
@@ -226,7 +226,7 @@ Responsible for infrastructure administration and implementation projects.
 | VCP-DCV | 2022 |
 | VTSP/VSP vRealize Operations | 2021 |
 | VTSP/VSP HCI | 2020 |
-| VTSP/VSP Foundation | 2019–2020 |
+| VTSP/VSP Foundation | 2019 to 2020 |
 
 
 
@@ -244,23 +244,10 @@ Responsible for infrastructure administration and implementation projects.
 
 | Degree | Institution | Year |
 |---------|-------------|------|
-| Postgraduate — Web & Mobile Development Engineering | SENAC | 2020 |
-| Technology Degree — IT Management | FATEC São José do Rio Preto | 2009 |
-| Technical Degree — Information Technology | ETEC Philadelpho Gouvêa Netto | 2006 |
+| Postgraduate, Web & Mobile Development Engineering | SENAC | 2020 |
+| Technology Degree, IT Management | FATEC São José do Rio Preto | 2009 |
+| Technical Degree, Information Technology | ETEC Philadelpho Gouvêa Netto | 2006 |
 
-
-
-# Professional Highlights
-
-✔ More than **15 years** working with enterprise infrastructure.
-
-✔ Specialized in **VMware** and **Veeam** ecosystems.
-
-✔ Strong background in **PowerShell automation**.
-
-✔ Developing enterprise applications using **Python** and **FastAPI**.
-
-✔ Focused on **AI-assisted Engineering**, **LLM orchestration**, **Cloud Cost Modeling** and **Enterprise Automation**.
 
 
 # GitHub Analytics
